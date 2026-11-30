@@ -1,6 +1,6 @@
 <img src="src/transcriptor_prime/assets/logo.png" alt="" width="88" align="right">
 
-# Transcriptor Prime 2.0.0 BETA 2
+# Transcriptor Prime 2.0.0
 
 A desktop app that turns audio or video recordings into plain-text transcripts with periodic
 timecodes. Everything runs **locally** — no cloud service, no API key, and nothing about your
@@ -117,7 +117,7 @@ Duration:   00:00:31
 Model:      small (int8, CPU)
 Language:   en (detected, 0.99)
 Generated:  2026-08-02 15:28
-Created by: Transcriptor Prime 2.0.0 BETA 2
+Created by: Transcriptor Prime 2.0.0
 
 ------------------------------------------------------------
 
@@ -149,7 +149,7 @@ Model:      small (int8, CPU)
 Language:   en (detected, 0.99)
 Speakers:   Interviewer, Jane Doe
 Generated:  2026-09-19 10:30
-Created by: Transcriptor Prime 2.0.0 BETA 2
+Created by: Transcriptor Prime 2.0.0
 
 ------------------------------------------------------------
 
@@ -341,7 +341,7 @@ pin again from the Start Menu.
 The running version appears in the window title and the first line of the log. Every transcript
 also records it in its `Created by:` header line.
 
-This is **2.0.0 BETA 2**, the second beta of 2.0.0, which adds speaker identification and the *Name speakers…* window. A
+This is **2.0.0**, which adds speaker identification and the *Name speakers…* window. A
 transcript made without speaker identification is byte-for-byte what 1.0.0 produced. Changes to
 the transcript format or the option set from here will be additive, and anything that is not
 will get a major version. See
