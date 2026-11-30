@@ -7,6 +7,16 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [2.0.0] - 2026-11-29
+
+The first stable release of 2.0.0, with speaker identification and the *Name speakers…* window
+from the two betas below. The window title, the startup log and every transcript's
+`Created by:` line now read `Transcriptor Prime 2.0.0`, and `pyproject.toml` reads `2.0.0`.
+
+### Changed
+
+- Version is **2.0.0**, no longer labelled BETA. No other changes since 2.0.0 BETA 2.
+
 ## [2.0.0 BETA 2] - 2026-09-27
 
 The window title, the startup log and every transcript's `Created by:` line read
